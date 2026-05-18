@@ -37,13 +37,6 @@ report.pdf    # Full write-up
 
 Python · `numpy` · `pandas` · `scipy` · `statsmodels` · `scikit-learn` · `matplotlib`
 
-## Run
-
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/
-```
-
 ## Reference
 
 V. V. Piterbarg, *Lecture Notes on Topics in Derivatives Pricing*, MATH70121, Imperial College London, 2026.
