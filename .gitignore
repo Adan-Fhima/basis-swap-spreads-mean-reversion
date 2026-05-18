@@ -1,0 +1,19 @@
+# Bloomberg data — licensing
+**/data/*.csv
+**/data/*.xlsx
+**/data/*.parquet
+**/data/*.xls
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
